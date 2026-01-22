@@ -1,0 +1,6 @@
+shuru
+rahko x;
+rahko y = 10;
+dalo x = y + 5;
+socho(x + y);
+khatam
